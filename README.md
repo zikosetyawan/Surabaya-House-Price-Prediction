@@ -87,7 +87,7 @@ Model Random Forest Regressor (baseline) dipilih sebagai model final karena memb
 ---
 
 ## Reference
-1. Dataset: Kaggle – House Price Dataset
+1. Dataset: Kaggle – [Surabaya House Price](https://www.kaggle.com/datasets/hanselds/surabaya-housing-dataset)
 2. Deployment: Streamlit Web Application (HuggingFace Spaces)
 3. Tools & Libraries:
     - https://scikit-learn.org/
