@@ -15,9 +15,6 @@
    │   ├── streamlit.py      - Main Streamlit app (UI routing)
    │   ├── eda.py            - EDA visualization untuk deployment
    │   ├── predict.py        - Logic inference dan prediksi harga
-   │   ├── model_rf_baseline.pkl
-   │   ├── common_kecamatan.pkl
-   │   └── final_features.pkl
    ├── requirements.txt      - Daftar dependency untuk deployment
 6. url.txt                   - URL dataset dan deployment
 
